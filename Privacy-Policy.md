@@ -1,3 +1,3 @@
-The breath - simple breathing app is for me and you. 
+The privacy policy is simple: no personal data shared with us will be given to any third party, under any circumstances. Your data will also never be used by us for any purpose without specific permission.
 
-The app does not collect or transmit any personal data, or communicate with the internet in any way.
+The app engages in no ad targeting, data mining, or other activities that may compromise your privacy, and we do not affiliate ourselves with any third parties that do so.
